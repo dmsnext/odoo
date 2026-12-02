@@ -131,8 +131,8 @@ if hasattr(PdfWriter, 'write_stream'):
     class BrandedFileWriter(PdfWriter):
         def write_stream(self, *args, **kwargs):
             self.add_metadata({
-                '/Creator': "Odoo",
-                '/Producer': "Odoo",
+                '/Creator': "Erpiant",
+                '/Producer': "Erpiant",
             })
             super().write_stream(*args, **kwargs)
 else:
@@ -140,8 +140,8 @@ else:
     class BrandedFileWriter(PdfWriter):
         def write(self, *args, **kwargs):
             self.addMetadata({
-                '/Creator': "Odoo",
-                '/Producer': "Odoo",
+                '/Creator': "Erpiant",
+                '/Producer': "Erpiant",
             })
             super().write(*args, **kwargs)
 
@@ -651,10 +651,10 @@ class OdooPdfFileWriter(PdfFileWriter):
         struct_tree_root = DictionaryObject({NameObject("/Type"): NameObject("/StructTreeRoot")})
         self._root_object[NameObject("/StructTreeRoot")] = struct_tree_root
 
-        # Set odoo as producer
+        # Erpiant come producer (regola: niente Odoo visibile)
         self.addMetadata({
-            '/Creator': "Odoo",
-            '/Producer': "Odoo",
+            '/Creator': "Erpiant",
+            '/Producer': "Erpiant",
         })
         self.is_pdfa = True
 
