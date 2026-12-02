@@ -1990,7 +1990,7 @@ msgstr "Elenco numerato"
 #. module: web_editor
 #: model_terms:ir.ui.view,arch_db:web_editor.tests
 msgid "Odoo Editor Tests"
-msgstr "Prove Editor Odoo"
+msgstr "Prove Editor Erpiant"
 
 #. module: web_editor
 #. odoo-javascript
@@ -2890,7 +2890,7 @@ msgid ""
 "it, please first download it from the original source and upload it in Odoo."
 msgstr ""
 "Ritaglio non supportato per questo tipo di immagine.<br/>Per effettuare il "
-"ritaglio, scaricare prima l'immagine originale e caricarla in Odoo."
+"ritaglio, scaricare prima l'immagine originale e caricarla in Erpiant."
 
 #. module: web_editor
 #. odoo-javascript

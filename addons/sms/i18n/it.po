@@ -242,7 +242,7 @@ msgid ""
 "An unknown error occurred. Please contact Odoo support if this error "
 "persists."
 msgstr ""
-"Si è verificato un errore sconosciuto. Contatta il supporto Odoo se l'errore "
+"Si è verificato un errore sconosciuto. Contatta il supporto Erpiant se l'errore "
 "persiste."
 
 #. module: sms

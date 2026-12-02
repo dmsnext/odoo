@@ -4662,14 +4662,14 @@ msgstr "Numero di domande"
 #. module: website_slides
 #: model_terms:ir.ui.view,arch_db:website_slides.mail_notification_channel_invite
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: website_slides
 #: model_terms:slide.slide,html_content:website_slides.slide_slide_demo_1_4
 #: model_terms:slide.slide,html_content:website_slides.slide_slide_demo_2_1
 #: model_terms:slide.slide,html_content:website_slides.slide_slide_demo_4_0
 msgid "Odoo • Image and Text"
-msgstr "Odoo • Immagine e testo"
+msgstr "Erpiant • Immagine e testo"
 
 #. module: website_slides
 #: model:res.groups,name:website_slides.group_website_slides_officer
@@ -7178,7 +7178,7 @@ msgid ""
 "e.g. In this video, we'll give you the keys on how Odoo can help you to grow "
 "your business. At the end, we'll propose you a quiz to test your knowledge."
 msgstr ""
-"es. Nel video forniremo i fattori chiave che spiegano in che modo Odoo può "
+"es. Nel video forniremo i fattori chiave che spiegano in che modo Erpiant può "
 "aiutare a far crescere la tua attività. Al termine, verrà proposto un quiz "
 "per mettere alla prova le tue conoscenze."
 

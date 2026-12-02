@@ -548,7 +548,7 @@ msgid ""
 "                  Current Membership Status, Discussions and History of "
 "Membership, etc."
 msgstr ""
-"Odoo consente di tenere traccia facilmente delle attività di un socio: \n"
+"Erpiant consente di tenere traccia facilmente delle attività di un socio: \n"
 "                 stato corrente dell'iscrizione, discussioni, cronologia "
 "delle iscrizioni ecc."
 

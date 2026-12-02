@@ -4159,7 +4159,7 @@ msgid ""
 "Make sure there is an IoT Box subscription associated with your Odoo "
 "database, then restart the IoT Box."
 msgstr ""
-"Assicurati che ci sia un abbonamento IoT box associato al database Odoo, poi "
+"Assicurati che ci sia un abbonamento IoT box associato al database Erpiant, poi "
 "riavvia l'IoT box."
 
 #. module: point_of_sale
@@ -4664,12 +4664,12 @@ msgstr "Numero di transazioni:"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/errors/error_handlers.js:0
 msgid "Odoo Server Error"
-msgstr "Errore Odoo Server"
+msgstr "Errore Erpiant Server"
 
 #. module: point_of_sale
 #: model:product.template,name:point_of_sale.product_odoo_sneakers_product_template
 msgid "Odoo Sneakers"
-msgstr "Sneakers Odoo"
+msgstr "Sneakers Erpiant"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -5430,7 +5430,7 @@ msgstr ""
 "Verifica se la stampante è ancora connessa. \n"
 "Alcuni browser non permettono le chiamate HTTP da siti web verso dispositivi "
 "nella rete (per ragioni di sicurezza). Se questo è il caso, dovrai seguire "
-"la documentazione Odoo relativa a \"Certificato autofirmato per stampanti "
+"la documentazione Erpiant relativa a \"Certificato autofirmato per stampanti "
 "ePOS\" e \"Connessione sicura (HTTPS)\" per risolvere il problema."
 
 #. module: point_of_sale
@@ -5889,7 +5889,7 @@ msgstr "Fornito da"
 #. odoo-javascript
 #: code:addons/point_of_sale/static/src/app/screens/receipt_screen/receipt/order_receipt.xml:0
 msgid "Powered by Odoo"
-msgstr "Powered by Odoo"
+msgstr "Powered by Erpiant"
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
@@ -6061,7 +6061,7 @@ msgid ""
 "invoice anytime, from Odoo's portal."
 msgstr ""
 "Stampa un'informazione sullo scontrino per permettere al cliente di accedere "
-"facilmente alla fattura in qualsiasi momento, dal portale Odoo."
+"facilmente alla fattura in qualsiasi momento, dal portale Erpiant."
 
 #. module: point_of_sale
 #: model_terms:ir.ui.view,arch_db:point_of_sale.res_config_settings_view_form
@@ -8454,7 +8454,7 @@ msgid ""
 "This sequence is automatically created by Odoo but you can change it to "
 "customize the reference numbers of your orders lines."
 msgstr ""
-"Sequenza generata automaticamente da Odoo, è possibile modificarla per "
+"Sequenza generata automaticamente da Erpiant, è possibile modificarla per "
 "personalizzare i numeri di riferimento delle righe d'ordine."
 
 #. module: point_of_sale
@@ -8464,7 +8464,7 @@ msgid ""
 "This sequence is automatically created by Odoo but you can change it to "
 "customize the reference numbers of your orders."
 msgstr ""
-"Sequenza generata automaticamente da Odoo, è possibile modificarla per "
+"Sequenza generata automaticamente da Erpiant, è possibile modificarla per "
 "personalizzare i numeri di riferimento degli ordini."
 
 #. module: point_of_sale
@@ -8879,7 +8879,7 @@ msgid ""
 "Until the connection is reestablished, Odoo Point of Sale will operate with "
 "limited functionality."
 msgstr ""
-"Odoo Punto Vendita avrà funzionalità limitate fino a quando non verrà "
+"Erpiant Punto Vendita avrà funzionalità limitate fino a quando non verrà "
 "ristabilita la connessione."
 
 #. module: point_of_sale

@@ -251,7 +251,7 @@ msgid ""
 "or in Odoo reports to track opportunities and related revenues."
 msgstr ""
 "Questi monitoraggi possono esser utilizzati in Google Analytics per tenere "
-"traccia di clic e visitatori, o nei resoconti Odoo per monitorare "
+"traccia di clic e visitatori, o nei resoconti Erpiant per monitorare "
 "opportunità e relativi ricavi."
 
 #. module: website_links

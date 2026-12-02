@@ -75,7 +75,7 @@ msgid ""
 "Attachments could not be logged in Odoo because their total size exceeded "
 "the allowed maximum."
 msgstr ""
-"Gli allegati non possono essere registrati in Odoo perché la loro dimensione "
+"Gli allegati non possono essere registrati in Erpiant perché la loro dimensione "
 "totale supera il massimo consentito."
 
 #. module: mail_plugin
@@ -463,7 +463,7 @@ msgstr "Nessuna azienda legata a questo contatto ha potuto essere arricchita"
 msgid "No company linked to this contact could be enriched or found in Odoo"
 msgstr ""
 "Nessuna azienda legata a questo contatto può essere arricchita o trovata in "
-"Odoo"
+"Erpiant"
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -511,13 +511,13 @@ msgstr "Notifica"
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
 msgid "Odoo Access Token"
-msgstr "Token di accesso Odoo"
+msgstr "Token di accesso Erpiant"
 
 #. module: mail_plugin
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
 msgid "Odoo Server URL"
-msgstr "URL server Odoo"
+msgstr "URL server Erpiant"
 
 #. module: mail_plugin
 #: model:ir.model.constraint,message:mail_plugin.constraint_res_partner_iap_unique_partner_id
@@ -596,7 +596,7 @@ msgstr "Entrate"
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
 msgid "Save in Odoo"
-msgstr "Salva in Odoo"
+msgstr "Salva in Erpiant"
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -627,7 +627,7 @@ msgstr "Cercare nel database"
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
 msgid "Search In Odoo"
-msgstr "Cerca in Odoo"
+msgstr "Cerca in Erpiant"
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -639,7 +639,7 @@ msgstr "Cerca contatto"
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
 msgid "Search contact in Odoo..."
-msgstr "Cercare contatto in Odoo..."
+msgstr "Cercare contatto in Erpiant..."
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -670,7 +670,7 @@ msgstr "Questa azienda non ha un indirizzo e-mail e non può essere arricchita."
 #. odoo-javascript
 #: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
 msgid "This contact does not exist in the Odoo database."
-msgstr "Questo contatto non esiste nel database di Odoo."
+msgstr "Questo contatto non esiste nel database di Erpiant."
 
 #. module: mail_plugin
 #. odoo-javascript
@@ -703,7 +703,7 @@ msgid ""
 "Warning: Attachments could not be logged in Odoo because their total size "
 "exceeded the allowed maximum."
 msgstr ""
-"Avviso: Gli allegati non possono essere registrati in Odoo perché la loro "
+"Avviso: Gli allegati non possono essere registrati in Erpiant perché la loro "
 "dimensione totale supera il massimo consentito."
 
 #. module: mail_plugin
@@ -745,7 +745,7 @@ msgstr "È necessario specificare almeno il partner_id oppure il nome e l'e-mail
 #. module: mail_plugin
 #: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
 msgid "access your Odoo database?"
-msgstr "l'accesso al database Odoo?"
+msgstr "l'accesso al database Erpiant?"
 
 #. module: mail_plugin
 #. odoo-javascript

@@ -441,24 +441,24 @@ msgid ""
 "businesses."
 msgstr ""
 "Più di 50.000 aziende fanno crescere <br class=\"d-none d-lg-inline\"/>le "
-"loro attività grazie a Odoo."
+"loro attività grazie a Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_call_to_action
 #: model_terms:ir.ui.view,arch_db:website.template_footer_call_to_action
 msgid "50,000+ companies run Odoo to grow their businesses."
-msgstr "Più di 50.000 aziende fanno crescere le loro attività grazie a Odoo."
+msgstr "Più di 50.000 aziende fanno crescere le loro attività grazie a Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_cta_box
 msgid "50,000+ companies run Odoo<br/>to grow their businesses."
 msgstr ""
-"Più di 50.000 aziende fanno crescere <br/>le loro attività grazie a Odoo."
+"Più di 50.000 aziende fanno crescere <br/>le loro attività grazie a Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_cta_mockups
 msgid "50,000+ companies trust Odoo."
-msgstr "Oltre 50.000 aziende si fidano di Odoo."
+msgstr "Oltre 50.000 aziende si fidano di Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_numbers_charts
@@ -5402,7 +5402,7 @@ msgid ""
 "customize and perfect for any web project, from corporate sites to personal "
 "blogs."
 msgstr ""
-"Progetta facilmente i modelli Odoo con un HTML pulito e CSS Bootstrap. "
+"Progetta facilmente i modelli Erpiant con un HTML pulito e CSS Bootstrap. "
 "Questi modelli offrono un design reattivo e mobile-first, che li rende "
 "semplici da personalizzare e perfetti per qualsiasi progetto web, dai siti "
 "aziendali ai blog personali."
@@ -7345,7 +7345,7 @@ msgstr "Vai alla scheda Temi"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.layout
 msgid "Go to your Odoo Apps"
-msgstr "Vai alle tue app di Odoo"
+msgstr "Vai alle tue app di Erpiant"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_carousel
@@ -7582,7 +7582,7 @@ msgstr "Aperitivo"
 #. odoo-javascript
 #: code:addons/website/static/src/snippets/s_countdown/options.xml:0
 msgid "Happy Odoo Anniversary!"
-msgstr "Felice anniversario Odoo!"
+msgstr "Felice anniversario Erpiant!"
 
 #. module: website
 #: model:ir.model.fields,field_description:website.field_website__has_social_default_image
@@ -8820,7 +8820,7 @@ msgid ""
 "            still customizable."
 msgstr ""
 "Sembra che, in alcuni punti, il sito stia ancora usando il vecchio\n"
-"            sistema colori di Odoo 13.0. Abbiamo fatto in modo che sia "
+"            sistema colori di Erpiant 13.0. Abbiamo fatto in modo che sia "
 "ancora\n"
 "            funzionante, ma raccomandiamo di provare a utilizzare il nuovo\n"
 "            sistema colori, comunque personalizzabile."
@@ -10081,7 +10081,7 @@ msgid ""
 "them an SMS, or call them right away while they are browsing your website."
 msgstr ""
 "Monitora i visitatori mentre navigano sul sito web con l'applicazione Social "
-"di Odoo. Coinvolgili con un solo clic utilizzando una richiesta di chat dal "
+"di Erpiant. Coinvolgili con un solo clic utilizzando una richiesta di chat dal "
 "vivo o una notifica push. Se hanno completato uno dei moduli, puoi inviare "
 "loro un SMS o chiamarli subito mentre stanno navigando sul sito."
 
@@ -10591,17 +10591,17 @@ msgstr "OPPURE"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.snippet_options
 msgid "Odoo Information"
-msgstr "Informazioni Odoo"
+msgstr "Informazioni Erpiant"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.snippet_options
 msgid "Odoo Menu"
-msgstr "Menù Odoo"
+msgstr "Menù Erpiant"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.show_website_info
 msgid "Odoo Version"
-msgstr "Versione Odoo"
+msgstr "Versione Erpiant"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_mega_menu_odoo_menu
@@ -12705,7 +12705,7 @@ msgid ""
 "picture, in just a few clicks."
 msgstr ""
 "Quando ti servono foto per illustrare il sito web, cerca nella finestra di "
-"dialogo multimediale. L'integrazione di Odoo con Unsplash, che offre milioni "
+"dialogo multimediale. L'integrazione di Erpiant con Unsplash, che offre milioni "
 "di foto libere da royalty e di alta qualità, consente di ottenere l'immagine "
 "perfetta in pochi clic."
 
@@ -14690,7 +14690,7 @@ msgid ""
 msgstr ""
 "Per ottenere più visitatori, è necessario puntare sulle parole chiave che "
 "vengono cercate spesso su Google. Con lo strumento SEO integrato, una volta "
-"definite alcune parole chiave, Odoo ti consiglierà le migliori parole chiave "
+"definite alcune parole chiave, Erpiant ti consiglierà le migliori parole chiave "
 "su cui puntare. Quindi, per aumentare il traffico, adatta di conseguenza il "
 "titolo e la descrizione."
 
@@ -16702,7 +16702,7 @@ msgstr ""
 #: code:addons/website/static/src/components/resource_editor/resource_editor_warning.xml:0
 msgid "Your changes might be lost during future Odoo upgrade."
 msgstr ""
-"Le modifiche potrebbero andare perse durante futuri aggiornamenti di Odoo."
+"Le modifiche potrebbero andare perse durante futuri aggiornamenti di Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_faq_list
@@ -16740,7 +16740,7 @@ msgid ""
 "Your instagram page must be public to be integrated into an Odoo website."
 msgstr ""
 "La tua pagina Instagram deve essere pubblica per essere integrata in un sito "
-"web Odoo."
+"web Erpiant."
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_cover
@@ -17224,7 +17224,7 @@ msgstr "dal logo"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.cookie_policy
 msgid "frontend_lang (Odoo)"
-msgstr "frontend_lang (Odoo)"
+msgstr "frontend_lang (Erpiant)"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.snippets
@@ -17460,10 +17460,10 @@ msgid ""
 "                                            utm_source (Odoo)<br/>\n"
 "                                            utm_medium (Odoo)"
 msgstr ""
-"im_livechat_previous_operator (Odoo)<br/>\n"
-"                                            utm_campaign (Odoo)<br/>\n"
-"                                            utm_source (Odoo)<br/>\n"
-"                                            utm_medium (Odoo)"
+"im_livechat_previous_operator (Erpiant)<br/>\n"
+"                                            utm_campaign (Erpiant)<br/>\n"
+"                                            utm_source (Erpiant)<br/>\n"
+"                                            utm_medium (Erpiant)"
 
 #. module: website
 #. odoo-javascript
@@ -17494,7 +17494,7 @@ msgstr "informare i clienti"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.show_website_info
 msgid "instance of Odoo, the"
-msgstr "di Odoo, l'"
+msgstr "di Erpiant, l'"
 
 #. module: website
 #: model:ir.model.fields.selection,name:website.selection__theme_ir_ui_view__inherit_id__ir_ui_view
@@ -17783,7 +17783,7 @@ msgstr "vendere di più"
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.cookie_policy
 msgid "session_id (Odoo)<br/>"
-msgstr "session_id (Odoo)<br/>"
+msgstr "session_id (Erpiant)<br/>"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.snippets

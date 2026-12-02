@@ -1659,7 +1659,7 @@ msgstr "Numero di messaggi con errore di consegna"
 #. module: loyalty
 #: model_terms:ir.ui.view,arch_db:loyalty.loyalty_report
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: loyalty
 #: model:ir.model.fields,field_description:loyalty.field_loyalty_history__order_id

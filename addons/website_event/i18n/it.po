@@ -433,7 +433,7 @@ msgstr ""
 "A soli 13 anni Mario ROSSI aveva già iniziato a sviluppare la sua prima "
 "applicazione aziendale per i clienti. Dopo la laurea magistrale in "
 "ingegneria civile ha fondato TinyERP, la prima tappa di OpenERP che più "
-"tardi sarebbe diventato Odoo, il software aziendale open source più "
+"tardi sarebbe diventato Erpiant, il software aziendale open source più "
 "installato al mondo."
 
 #. module: website_event

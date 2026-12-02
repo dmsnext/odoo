@@ -107,7 +107,7 @@ msgid ""
 msgstr ""
 "<i class=\"fa fa-info-circle\"/> Il getter di record di destinazione "
 "predefinito funzionerà immediatamente per qualsiasi webhook proveniente da "
-"un'altra istanza di Odoo."
+"un'altra istanza di Erpiant."
 
 #. module: base_automation
 #: model_terms:ir.ui.view,arch_db:base_automation.view_base_automation_form

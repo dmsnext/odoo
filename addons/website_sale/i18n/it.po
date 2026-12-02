@@ -3164,7 +3164,7 @@ msgstr "Numero di prodotti in griglia nel negozio"
 #. module: website_sale
 #: model_terms:ir.ui.view,arch_db:website_sale.snippet_options
 msgid "Odoo Menu"
-msgstr "Menu Odoo"
+msgstr "Menu Erpiant"
 
 #. module: website_sale
 #: model:product.public.category,name:website_sale.public_category_desks_office

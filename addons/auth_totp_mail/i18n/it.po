@@ -108,7 +108,7 @@ msgstr "Dispositivo di autenticazione"
 #. module: auth_totp_mail
 #: model:mail.template,subject:auth_totp_mail.mail_template_totp_invite
 msgid "Invitation to activate two-factor authentication on your Odoo account"
-msgstr "Invito ad attivare l'autenticazione a due fattori sul tuo account Odoo"
+msgstr "Invito ad attivare l'autenticazione a due fattori sul tuo account Erpiant"
 
 #. module: auth_totp_mail
 #. odoo-python

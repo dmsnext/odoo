@@ -1733,7 +1733,7 @@ msgid ""
 "it, please first download it from the original source and upload it in Odoo."
 msgstr ""
 "Ritaglio non supportato per questo tipo di immagine.<br/>Per effettuare il "
-"ritaglio, scaricare prima l'immagine originale e caricarla in Odoo."
+"ritaglio, scaricare prima l'immagine originale e caricarla in Erpiant."
 
 #. module: html_editor
 #. odoo-javascript

@@ -79,7 +79,7 @@ msgid ""
 "set to authenticate the messages sent from Stripe to Odoo."
 msgstr ""
 "Se sul tuo account Stripe è abilitato un webhook, questo segreto di firma "
-"deve essere impostato per autenticare i messaggi inviati da Stripe a Odoo."
+"deve essere impostato per autenticare i messaggi inviati da Stripe a Erpiant."
 
 #. module: payment_stripe
 #. odoo-javascript

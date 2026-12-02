@@ -726,7 +726,7 @@ msgid ""
 "is the Odoo reference."
 msgstr ""
 "È possibile scegliere modelli diversi per ciascun tipo di riferimento. Il "
-"predefinito è il riferimento Odoo."
+"predefinito è il riferimento Erpiant."
 
 #. module: l10n_ch
 #. odoo-python

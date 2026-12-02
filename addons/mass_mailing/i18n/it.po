@@ -551,7 +551,7 @@ msgstr "<span style=\"font-size: 48px;\">8</span>"
 msgid "<span style=\"font-weight: bolder;\">50,000+ companies</span> run Odoo."
 msgstr ""
 "<span style=\"font-weight: bolder;\">Più di 50.000 aziende</span> utilizzano "
-"Odoo."
+"Erpiant."
 
 #. module: mass_mailing
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_comparisons
@@ -3531,7 +3531,7 @@ msgid ""
 "other Odoo apps."
 msgstr ""
 "Non c'è bisogno di importare le mailing list, puoi inviare mailing ai "
-"contatti salvati in altre applicazioni Odoo."
+"contatti salvati in altre applicazioni Erpiant."
 
 #. module: mass_mailing
 #: model_terms:ir.actions.act_window,help:mass_mailing.mailing_filter_action
@@ -4723,7 +4723,7 @@ msgstr "Grazie per esserti unito a noi!"
 #: model_terms:ir.ui.view,arch_db:mass_mailing.s_text_block
 msgid "That way, Odoo evolves much faster than any other solution."
 msgstr ""
-"In questo modo, Odoo evolve molto più velocemente di qualsiasi altra "
+"In questo modo, Erpiant evolve molto più velocemente di qualsiasi altra "
 "soluzione. "
 
 #. module: mass_mailing
@@ -4764,7 +4764,7 @@ msgid ""
 "                    business experts to build hundreds of apps in just a few "
 "years."
 msgstr ""
-"Il modello open source di Odoo ha permesso di mobilitare migliaia di "
+"Il modello open source di Erpiant ha permesso di mobilitare migliaia di "
 "sviluppatori ed\n"
 "                    esperti aziendali, per creare centinaia di applicazioni "
 "nel giro di pochi anni."
@@ -4776,7 +4776,7 @@ msgid ""
 "developers and business experts to build hundreds of apps in just a few "
 "years."
 msgstr ""
-"Il modello open source di Odoo ha permesso di mobilitare migliaia di "
+"Il modello open source di Erpiant ha permesso di mobilitare migliaia di "
 "sviluppatori ed esperti aziendali, per creare centinaia di applicazioni nel "
 "giro di pochi anni."
 
@@ -5061,7 +5061,7 @@ msgid ""
 "Usability improvements made on Odoo will automatically apply to all\n"
 "                    of our fully integrated apps."
 msgstr ""
-"I miglioramenti all'usabilità apportati da Odoo vengono applicati in modo\n"
+"I miglioramenti all'usabilità apportati da Erpiant vengono applicati in modo\n"
 "                                automatico a tutte le applicazioni integrate."
 
 #. module: mass_mailing
@@ -5074,7 +5074,7 @@ msgid ""
 "normal mails."
 msgstr ""
 "Utilizzo di un server di posta specifico in via prioritaria. Diversamente "
-"Odoo fa affidamento al primo server di posta in uscita disponibile (in base "
+"Erpiant fa affidamento al primo server di posta in uscita disponibile (in base "
 "alla loro sequenza), come per le e-mail normali."
 
 #. module: mass_mailing
@@ -5267,7 +5267,7 @@ msgid ""
 "                    It provides top notch usability that scales across all "
 "apps."
 msgstr ""
-"Con solide basi tecniche, il framework Odoo è unico.\n"
+"Con solide basi tecniche, il framework Erpiant è unico.\n"
 "                    Fornisce una eccellente usabilità che scala su tutte le "
 "applicazioni."
 
@@ -5278,7 +5278,7 @@ msgid ""
 "<span style=\"font-weight: bolder;\">top notch usability that scales across "
 "all apps</span>."
 msgstr ""
-"Il framework di Odoo è unico con solide basi tecniche. Fornisce <span "
+"Il framework di Erpiant è unico con solide basi tecniche. Fornisce <span "
 "style=\"font-weight: bolder;\">un'eccellente usabilità che si estende a "
 "tutte le app</span>."
 
@@ -5385,7 +5385,7 @@ msgid ""
 "                send emails<br> to any contact saved in other Odoo apps."
 msgstr ""
 "È possibile inviare e-mail in modo facile a tutti i contatti salvati in\n"
-"                altre applicazioni<br> Odoo; non è necessario importare le "
+"                altre applicazioni<br> Erpiant; non è necessario importare le "
 "liste di invio e-mail."
 
 #. module: mass_mailing

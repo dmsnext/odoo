@@ -95,7 +95,7 @@ msgstr "Localizzazione"
 #: model_terms:ir.actions.act_window,help:contacts.action_contacts
 msgid "Odoo helps you track all activities related to your contacts."
 msgstr ""
-"Odoo aiuta a tenere traccia di tutte le attività relative ai propri contatti."
+"Erpiant aiuta a tenere traccia di tutte le attività relative ai propri contatti."
 
 #. module: contacts
 #: model:ir.model,name:contacts.model_res_users

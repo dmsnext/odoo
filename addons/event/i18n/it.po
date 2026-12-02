@@ -2765,7 +2765,7 @@ msgstr ""
 "A soli 13 anni Mario ROSSI aveva già iniziato a sviluppare la sua prima "
 "applicazione aziendale per i clienti. Dopo la laurea magistrale in "
 "ingegneria civile ha fondato TinyERP, la prima tappa di OpenERP che più "
-"tardi sarebbe diventato Odoo, il software aziendale open source più "
+"tardi sarebbe diventato Erpiant, il software aziendale open source più "
 "installato al mondo."
 
 #. module: event
@@ -3745,7 +3745,7 @@ msgid ""
 "Finished events. Odoo will automatically move them to this stage once their "
 "end date has passed."
 msgstr ""
-"Eventi terminati. Odoo li sposterà automaticamente da questa fase una volta "
+"Eventi terminati. Erpiant li sposterà automaticamente da questa fase una volta "
 "che la data di fine viene superata."
 
 #. module: event

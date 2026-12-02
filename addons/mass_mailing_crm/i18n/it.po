@@ -81,7 +81,7 @@ msgid ""
 "Note that Odoo cannot track replies if they are sent towards email addresses "
 "to this database."
 msgstr ""
-"Odoo non può tracciare le risposte se vengono inviate agli indirizzi e-mail "
+"Erpiant non può tracciare le risposte se vengono inviate agli indirizzi e-mail "
 "di questo database."
 
 #. module: mass_mailing_crm

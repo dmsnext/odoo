@@ -5570,25 +5570,25 @@ msgstr "Ottobre"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/chart/plugins/odoo_chart_core_plugin.js:0
 msgid "Odoo Bar Chart"
-msgstr "Grafico barre Odoo"
+msgstr "Grafico barre Erpiant"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/chart/plugins/odoo_chart_core_plugin.js:0
 msgid "Odoo Line Chart"
-msgstr "Grafico linee Odoo"
+msgstr "Grafico linee Erpiant"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/chart/plugins/odoo_chart_core_plugin.js:0
 msgid "Odoo Pie Chart"
-msgstr "Grafico torta Odoo"
+msgstr "Grafico torta Erpiant"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/hooks.js:0
 msgid "Odoo Spreadsheet"
-msgstr "Fogli di calcolo Odoo"
+msgstr "Fogli di calcolo Erpiant"
 
 #. module: spreadsheet
 #. odoo-javascript

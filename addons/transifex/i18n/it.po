@@ -84,7 +84,7 @@ msgstr "Non tradotto"
 #. module: transifex
 #: model:ir.model.fields,help:transifex.field_transifex_code_translation__transifex_url
 msgid "Propose a modification in the official version of Odoo"
-msgstr "Propone una modifica nella versione ufficiale di Odoo"
+msgstr "Propone una modifica nella versione ufficiale di Erpiant"
 
 #. module: transifex
 #. odoo-javascript

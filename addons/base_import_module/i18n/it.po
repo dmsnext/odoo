@@ -281,7 +281,7 @@ msgstr "Stato"
 #. odoo-python
 #: code:addons/base_import_module/models/ir_module.py:0
 msgid "Studio customizations require the Odoo Studio app."
-msgstr "Le personalizzazioni Studio richiedono l'applicazione Studio di Odoo"
+msgstr "Le personalizzazioni Studio richiedono l'applicazione Studio di Erpiant"
 
 #. module: base_import_module
 #. odoo-python

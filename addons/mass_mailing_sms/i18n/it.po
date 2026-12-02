@@ -668,7 +668,7 @@ msgid ""
 "Odoo apps."
 msgstr ""
 "Non c'è bisogno di importare le mailing list, puoi inviare SMS ai contatti "
-"salvati in altre applicazioni Odoo."
+"salvati in altre applicazioni Erpiant."
 
 #. module: mass_mailing_sms
 #: model:ir.model.fields.selection,name:mass_mailing_sms.selection__mailing_trace__failure_type__sms_not_allowed

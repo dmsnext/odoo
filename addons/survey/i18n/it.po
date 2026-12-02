@@ -3327,13 +3327,13 @@ msgstr "Occorrenza"
 #. module: survey
 #: model_terms:ir.ui.view,arch_db:survey.certification_report_view_general
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: survey
 #. odoo-python
 #: code:addons/survey/models/survey_survey_template.py:0
 msgid "Odoo Certification"
-msgstr "Certificazione Odoo"
+msgstr "Certificazione Erpiant"
 
 #. module: survey
 #: model:survey.question.answer,value:survey.vendor_certification_page_2_question_2_choice_5
@@ -5401,7 +5401,7 @@ msgid ""
 "Welcome to this Odoo certification. You will receive 2 random questions out "
 "of a pool of 3."
 msgstr ""
-"Benvenuto in questa certificazione Odoo. Riceverai 2 domande casuali da un "
+"Benvenuto in questa certificazione Erpiant. Riceverai 2 domande casuali da un "
 "gruppo di 3."
 
 #. module: survey
@@ -5447,7 +5447,7 @@ msgstr "Qual è il significato dell'acronimo \"ODOO\"?"
 #. odoo-python
 #: code:addons/survey/models/survey_survey_template.py:0
 msgid "What does one need to get to pass an Odoo Survey?"
-msgstr "Qual è il punteggio da ottenere per superare un sondaggio Odoo?"
+msgstr "Qual è il punteggio da ottenere per superare un sondaggio Erpiant?"
 
 #. module: survey
 #. odoo-python
@@ -5510,7 +5510,7 @@ msgstr "Qual è la tua data di nascita?"
 #. odoo-javascript
 #: code:addons/survey/static/src/js/tours/survey_tour.js:0
 msgid "Whenever you pick an answer, Odoo saves it for you."
-msgstr "Ogni volta che scegli una risposta, Odoo la salva per te."
+msgstr "Ogni volta che scegli una risposta, Erpiant la salva per te."
 
 #. module: survey
 #: model:survey.question,title:survey.survey_demo_quiz_p1_q3

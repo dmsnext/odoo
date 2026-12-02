@@ -59,7 +59,7 @@ msgid ""
 "error persists."
 msgstr ""
 "Si è verificato un errore durante la connessione a %s. Contatta il supporto "
-"Odoo se l'errore persiste."
+"Erpiant se l'errore persiste."
 
 #. module: iap
 #: model:ir.model.fields,field_description:iap.field_iap_account__balance
@@ -210,7 +210,7 @@ msgstr "Nome"
 #. module: iap
 #: model_terms:ir.ui.view,arch_db:iap.res_config_settings_view_form
 msgid "Odoo IAP"
-msgstr "Acquisti integrati Odoo"
+msgstr "Acquisti integrati Erpiant"
 
 #. module: iap
 #. odoo-python
@@ -252,7 +252,7 @@ msgstr "Servizio bloccato"
 #. odoo-javascript
 #: code:addons/iap/static/src/js/insufficient_credit_error_handler.js:0
 msgid "Start a Trial at Odoo"
-msgstr "Inizia una prova con Odoo"
+msgstr "Inizia una prova con Erpiant"
 
 #. module: iap
 #: model:ir.model.fields,field_description:iap.field_iap_account__state

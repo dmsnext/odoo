@@ -133,7 +133,7 @@ msgid ""
 "API Keys allow your users to access Odoo with external tools when multi-"
 "factor authentication is enabled."
 msgstr ""
-"Le chiavi API permettono ai tuoi utenti di accedere a Odoo con strumenti  "
+"Le chiavi API permettono ai tuoi utenti di accedere a Erpiant con strumenti  "
 "esterni quando è attiva l'autenticazione a più fattori."
 
 #. module: base_setup
@@ -450,7 +450,7 @@ msgstr "Autenticazione OAuth"
 #. module: base_setup
 #: model_terms:ir.ui.view,arch_db:base_setup.res_config_settings_view_form
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: base_setup
 #: model:ir.model.fields,field_description:base_setup.field_res_config_settings__module_partner_autocomplete
@@ -537,7 +537,7 @@ msgid ""
 "This name will be used for the application when Odoo is installed through "
 "the browser."
 msgstr ""
-"Questo nome verrà utilizzato per l'applicazione quando Odoo viene installato "
+"Questo nome verrà utilizzato per l'applicazione quando Erpiant viene installato "
 "attraverso il browser."
 
 #. module: base_setup
@@ -593,7 +593,7 @@ msgid ""
 "companies. When selecting one item, the company data and logo are auto-"
 "filled."
 msgstr ""
-"Quando viene popolata la rubrica, Odoo fornisce un elenco di aziende "
+"Quando viene popolata la rubrica, Erpiant fornisce un elenco di aziende "
 "corrispondenti. Selezionando una voce vengono compilati in modo automatico i "
 "dati e il logo dell'azienda."
 

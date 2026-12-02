@@ -48,13 +48,13 @@ msgstr ""
 "            <p class=\"o_view_nocontent_smiling_face\">\n"
 "                Aggiungi indirizzi all'Elenco consentiti\n"
 "            </p><p>\n"
-"                Per proteggerti dallo spam e dai loop di risposta, Odoo "
+"                Per proteggerti dallo spam e dai loop di risposta, Erpiant "
 "blocca automaticamente le e-mail\n"
 "                verso la tua casella dopo un limite di <b>%(threshold)i</b> "
 "e-mail ogni <b>%(minutes)i</b>\n"
 "                minuti. Se ci sono indirizzi dai quali hai bisogno di "
 "ricevere aggiornamenti\n"
-"                frequenti, puoi aggiungerli in basso e Odoo li lascerà "
+"                frequenti, puoi aggiungerli in basso e Erpiant li lascerà "
 "passare.\n"
 "            </p>"
 
@@ -4525,7 +4525,7 @@ msgstr "Gestire via e-mail"
 #. module: mail
 #: model:ir.model.fields.selection,name:mail.selection__res_users__notification_type__inbox
 msgid "Handle in Odoo"
-msgstr "Gestire tramite Odoo"
+msgstr "Gestire tramite Erpiant"
 
 #. module: mail
 #: model:ir.model.fields,field_description:mail.field_mail_activity_schedule__has_error
@@ -4936,7 +4936,7 @@ msgid ""
 "enter the domain name here."
 msgstr ""
 "Se è stato impostato un dominio e-mail catchall reindirizzato al server "
-"Odoo, inserirlo qui."
+"Erpiant, inserirlo qui."
 
 #. module: mail
 #: model:ir.model.fields,help:mail.field_res_config_settings__use_twilio_rtc_servers
@@ -5114,7 +5114,7 @@ msgstr "Installa"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/web/messaging_menu_patch.js:0
 msgid "Install Odoo"
-msgstr "Installa Odoo"
+msgstr "Installa Erpiant"
 
 #. module: mail
 #: model:ir.ui.menu,name:mail.discuss_channel_integrations_menu
@@ -5437,7 +5437,7 @@ msgstr ""
 "          manterrà segreta la chiave privata e l'utilizzerà per "
 "decrittografare il payload\n"
 "- auth: il valore auth deve essere trattato come valore segreto e non "
-"condiviso al di fuori di Odoo"
+"condiviso al di fuori di Erpiant"
 
 #. module: mail
 #: model:ir.model.fields,help:mail.field_mail_tracking_duration_mixin__duration_tracking
@@ -7160,19 +7160,19 @@ msgstr "Numero di messaggi con errore di consegna"
 #: model_terms:ir.ui.view,arch_db:mail.mail_notification_layout
 #: model_terms:ir.ui.view,arch_db:mail.mail_notification_light
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: mail
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/notification_permission_service.js:0
 msgid "Odoo will not send notifications on this device."
-msgstr "Odoo non invierà notifiche a questo dispositivo."
+msgstr "Erpiant non invierà notifiche a questo dispositivo."
 
 #. module: mail
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/notification_permission_service.js:0
 msgid "Odoo will send notifications on this device!"
-msgstr "Odoo invierà notifiche a questo dispositivo!"
+msgstr "Erpiant invierà notifiche a questo dispositivo!"
 
 #. module: mail
 #: model:ir.model.fields.selection,name:mail.selection__res_config_settings__tenor_content_filter__off
@@ -7276,7 +7276,7 @@ msgstr "Possono essere modificati solo i modelli personalizzati."
 #. module: mail
 #: model:ir.model.constraint,message:mail.constraint_res_users_notification_type
 msgid "Only internal user can receive notifications in Odoo"
-msgstr "Solo gli utenti interni possono ricevere notifiche in Odoo"
+msgstr "Solo gli utenti interni possono ricevere notifiche in Erpiant"
 
 #. module: mail
 #. odoo-python
@@ -7909,7 +7909,7 @@ msgid ""
 msgstr ""
 "Politica su come gestire le notifiche del registro comunicazioni:\n"
 "- E-mail: le notifiche vengono inviate all'indirizzo e-mail\n"
-"- Odoo: le notifiche compaiono nella posta in arrivo Odoo"
+"- Erpiant: le notifiche compaiono nella posta in arrivo Erpiant"
 
 #. module: mail
 #: model:ir.model.fields,help:mail.field_mail_alias__alias_contact
@@ -8263,7 +8263,7 @@ msgstr "Motivo"
 #. module: mail
 #: model:res.groups,name:mail.group_mail_notification_type_inbox
 msgid "Receive notifications in Odoo"
-msgstr "Ricevi notifiche in Odoo"
+msgstr "Ricevi notifiche in Erpiant"
 
 #. module: mail
 #: model:ir.model.fields.selection,name:mail.selection__mail_mail__state__received
@@ -9989,7 +9989,7 @@ msgid ""
 "email that does not reply to an existing record will cause the creation of a "
 "new record of this model (e.g. a Project Task)"
 msgstr ""
-"Il modello (tipo di documento Odoo) a cui corrisponde questo alias. Le e-"
+"Il modello (tipo di documento Erpiant) a cui corrisponde questo alias. Le e-"
 "mail in arrivo che non rispondono a un record esistente attivano la "
 "creazione di un nuovo record per questo modello (es. lavoro di un progetto)"
 
@@ -10179,7 +10179,7 @@ msgid ""
 msgstr ""
 "Questa opzione rimuove in modo permanente qualsiasi traccia di un'e-mail "
 "dopo l'invio, anche dal menù tecnico nelle impostazioni. Serve per "
-"preservare lo spazio di archiviazione del database Odoo."
+"preservare lo spazio di archiviazione del database Erpiant."
 
 #. module: mail
 #. odoo-javascript

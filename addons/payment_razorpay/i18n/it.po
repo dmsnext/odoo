@@ -176,7 +176,7 @@ msgstr "La transazione non è legata a un token."
 msgid "Transactions processed by Razorpay can't be manually voided from Odoo."
 msgstr ""
 "Le operazioni elaborate da Razorpay non possono essere annullate manualmente "
-"da Odoo."
+"da Erpiant."
 
 #. module: payment_razorpay
 #: model_terms:ir.ui.view,arch_db:payment_razorpay.payment_provider_form_razorpay

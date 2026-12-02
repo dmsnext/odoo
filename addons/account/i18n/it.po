@@ -354,7 +354,7 @@ msgid ""
 ". The journal entries need to be computed by Odoo before being posted in "
 "your company's currency."
 msgstr ""
-". Le voci del giornale devono essere calcolate da Odoo prima di essere "
+". Le voci del giornale devono essere calcolate da Erpiant prima di essere "
 "pubblicate nella valuta della vostra azienda."
 
 #. module: account
@@ -2623,7 +2623,7 @@ msgid ""
 "at any time in the vendor's profile."
 msgstr ""
 "Dopo aver importato tre fatture per un fornitore senza apportare modifiche, "
-"Odoo suggerisce di convalidare automaticamente le fatture future. È "
+"Erpiant suggerisce di convalidare automaticamente le fatture future. È "
 "possibile disattivare questa funzione in qualsiasi momento nel profilo del "
 "fornitore."
 
@@ -3719,7 +3719,7 @@ msgstr "Banca e cassa"
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.report_statement
 msgid "Bank of odoo"
-msgstr "Banca di Odoo"
+msgstr "Banca di Erpiant"
 
 #. module: account
 #. odoo-python
@@ -5929,7 +5929,7 @@ msgid ""
 "Date from which the accounting is managed in Odoo. It is the date of the "
 "opening entry."
 msgstr ""
-"Data di inizio gestione della contabilità con Odoo. Corrisponde alla "
+"Data di inizio gestione della contabilità con Erpiant. Corrisponde alla "
 "registrazione di apertura."
 
 #. module: account
@@ -10408,7 +10408,7 @@ msgid ""
 "SEPA Direct Debit: Get paid in the SEPA zone thanks to a mandate your "
 "partner will have granted to you. Module account_sepa is necessary.\n"
 msgstr ""
-"Manuale: ricevi i pagamenti con qualsiasi metodo al di fuori di Odoo.\n"
+"Manuale: ricevi i pagamenti con qualsiasi metodo al di fuori di Erpiant.\n"
 "Fornitori di servizi di pagamento: ogni fornitore di pagamento ha il proprio "
 "metodo. Richiedi una transazione su/per una carta grazie ad un token di "
 "pagamento salvato dal partner durante un acquisto o un abbonamento "
@@ -10427,8 +10427,8 @@ msgid ""
 "SEPA Credit Transfer: Pay in the SEPA zone by submitting a SEPA Credit "
 "Transfer file to your bank. Module account_sepa is necessary.\n"
 msgstr ""
-"Manuale: paga con ogni metodo al di fuori di Odoo.\n"
-"Assegno: paga le fatture tramite asegno e stampale da Odoo.\n"
+"Manuale: paga con ogni metodo al di fuori di Erpiant.\n"
+"Assegno: paga le fatture tramite asegno e stampale da Erpiant.\n"
 "Bonifico SEPA: paga nell'area SEPA inviando un file per il bonifico SEPA "
 "alla tua banca. È necessario il modulo account_sepa.\n"
 
@@ -10449,12 +10449,12 @@ msgid ""
 "SEPA Direct Debit: Get paid in the SEPA zone thanks to a mandate your "
 "partner will have granted to you. Module account_sepa is necessary.\n"
 msgstr ""
-"Manuale: paga oppure ricevi pagamenti al di fuori di Odoo, con qualsiasi "
+"Manuale: paga oppure ricevi pagamenti al di fuori di Erpiant, con qualsiasi "
 "metodo.\n"
 "Fornitori di pagamento: ogni fornitore ha il proprio metodo. Richiedi una "
 "transazione su o verso una carta grazie ad un token di pagamento salvato dal "
 "partner quando compri o effettui un abbonamento online.\n"
-"Assegno: paga le fatture con gli assegni e stampali da Odoo.\n"
+"Assegno: paga le fatture con gli assegni e stampali da Erpiant.\n"
 "Versamento in lotto: colleziona vari assegni dei clienti generando e "
 "inviando un versamento complessivo alla tua banca. È necessario il modulo "
 "account_batch_payment.\n"
@@ -11409,12 +11409,12 @@ msgstr "Ottobre"
 #. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_journal__invoice_reference_model__odoo
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: account
 #: model:ir.model.fields.selection,name:account.selection__account_report_expression__engine__domain
 msgid "Odoo Domain"
-msgstr "Dominio Odoo"
+msgstr "Dominio Erpiant"
 
 #. module: account
 #: model_terms:ir.actions.act_window,help:account.action_bank_statement_tree
@@ -11423,21 +11423,21 @@ msgid ""
 "Odoo allows you to reconcile a statement line directly with\n"
 "                the related sale or purchase invoices."
 msgstr ""
-"Odoo consente di riconciliare direttamente una riga di estratto\n"
+"Erpiant consente di riconciliare direttamente una riga di estratto\n"
 "                conto con le relative fatture di vendita o acquisto."
 
 #. module: account
 #: model_terms:ir.actions.act_window,help:account.res_partner_action_customer
 msgid "Odoo helps you easily track all activities related to a customer."
 msgstr ""
-"Odoo aiuta a tenere traccia facilmente di tutte le attività relative a un "
+"Erpiant aiuta a tenere traccia facilmente di tutte le attività relative a un "
 "cliente."
 
 #. module: account
 #: model_terms:ir.actions.act_window,help:account.res_partner_action_supplier
 msgid "Odoo helps you easily track all activities related to a supplier."
 msgstr ""
-"Odoo aiuta a tenere traccia facilmente di tutte le attività relative a un "
+"Erpiant aiuta a tenere traccia facilmente di tutte le attività relative a un "
 "fornitore."
 
 #. module: account
@@ -14157,7 +14157,7 @@ msgstr ""
 "\n"
 "È accettata qualsiasi estensione dei file.\n"
 "\n"
-"Odoo interpreta solo file PDF e XML"
+"Erpiant interpreta solo file PDF e XML"
 
 #. module: account
 #: model:ir.actions.act_window,name:account.account_send_payment_receipt_by_email_action
@@ -17898,7 +17898,7 @@ msgid ""
 "it."
 msgstr ""
 "Utilizza questo campo per inserire l'importo totale della fattura.\n"
-"Odoo creerà automaticamente una riga di fattura con valori predefiniti per "
+"Erpiant creerà automaticamente una riga di fattura con valori predefiniti per "
 "la corrispondenza."
 
 #. module: account
@@ -18191,7 +18191,7 @@ msgstr ""
 "                ordini di acquisto o alle ricezioni. Ciò consente di tenere\n"
 "                sotto controllo le fatture ricevute dal fornitore in "
 "conformità\n"
-"                con il documento in bozza di Odoo."
+"                con il documento in bozza di Erpiant."
 
 #. module: account
 #. odoo-javascript
@@ -18464,7 +18464,7 @@ msgid ""
 "is the Odoo reference."
 msgstr ""
 "È possibile scegliere modelli diversi per ciascun tipo di riferimento. Il "
-"predefinito è il riferimento Odoo."
+"predefinito è il riferimento Erpiant."
 
 #. module: account
 #. odoo-python

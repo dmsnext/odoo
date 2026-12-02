@@ -40,7 +40,7 @@ msgstr "Si è verificato un errore durante la comunicazione con il proxy."
 msgid "An error occurred while linking your Razorpay account with Odoo."
 msgstr ""
 "Si è verificato un errore durante il collegamento dell'account Razorpay con "
-"Odoo."
+"Erpiant."
 
 #. module: payment_razorpay_oauth
 #: model_terms:ir.ui.view,arch_db:payment_razorpay_oauth.payment_provider_form_razorpay_oauth

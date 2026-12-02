@@ -282,7 +282,7 @@ msgstr "Invia SMS di prova"
 #. module: sms_twilio
 #: model:ir.model.fields.selection,name:sms_twilio.selection__res_company__sms_provider__iap
 msgid "Send via Odoo"
-msgstr "Invia con Odoo"
+msgstr "Invia con Erpiant"
 
 #. module: sms_twilio
 #: model:ir.model.fields.selection,name:sms_twilio.selection__res_company__sms_provider__twilio
@@ -325,7 +325,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/sms_twilio/wizard/sms_twilio_account_manage.py:0
 msgid "This is a test SMS from Odoo"
-msgstr "Questo è un SMS di prova da Odoo"
+msgstr "Questo è un SMS di prova da Erpiant"
 
 #. module: sms_twilio
 #. odoo-python
@@ -372,13 +372,13 @@ msgstr "URL statuscallback Twilio non corretto"
 #. odoo-python
 #: code:addons/sms_twilio/tools/sms_api.py:0
 msgid "Unknown error, please contact Odoo support"
-msgstr "Errore sconosciuto, contatta il supporto Odoo"
+msgstr "Errore sconosciuto, contatta il supporto Erpiant"
 
 #. module: sms_twilio
 #. odoo-python
 #: code:addons/sms_twilio/tools/sms_api.py:0
 msgid "Unknown failure at sending, please contact Odoo support"
-msgstr "Errore sconosciuto al momento dell'invio, contatta il supporto Odoo"
+msgstr "Errore sconosciuto al momento dell'invio, contatta il supporto Erpiant"
 
 #. module: sms_twilio
 #. odoo-python

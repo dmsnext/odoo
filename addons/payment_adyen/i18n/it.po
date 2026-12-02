@@ -225,7 +225,7 @@ msgid ""
 msgstr ""
 "L'acquisizione o l'annullamento dell'operazione potrebbe impiegare alcuni "
 "minuti per essere\n"
-"                    elaborata da Adyen e trasmessa a Odoo."
+"                    elaborata da Adyen e trasmessa a Erpiant."
 
 #. module: payment_adyen
 #. odoo-python

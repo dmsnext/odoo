@@ -131,7 +131,7 @@ msgid ""
 "Use this if you want to charge your customers cards only when\n"
 "you are sure you can ship the goods to them."
 msgstr ""
-"Cattura l'importo da Odoo, quando la consegna è completata.\n"
+"Cattura l'importo da Erpiant, quando la consegna è completata.\n"
 "Usa questo se vuoi addebitare le carte dei tuoi clienti solo quando\n"
 "sei sicuro di poter spedire la merce a loro."
 

@@ -3384,7 +3384,7 @@ msgid ""
 "questions related to Odoo."
 msgstr ""
 "L'obiettivo di questo sito è di creare una base rilevante di conoscenze che "
-"risponda a domande relative a Odoo. "
+"risponda a domande relative a Erpiant. "
 
 #. module: website_forum
 #: model_terms:ir.ui.view,arch_db:website_forum.post_description_full
@@ -4074,7 +4074,7 @@ msgstr "qui"
 #: model_terms:ir.ui.view,arch_db:website_forum.default_faq
 msgid "how to configure or customize Odoo to specific business needs,"
 msgstr ""
-"come configurare o personalizzare Odoo per particolari esigenze lavorative,"
+"come configurare o personalizzare Erpiant per particolari esigenze lavorative,"
 
 #. module: website_forum
 #: model_terms:forum.forum,faq:website_forum.forum_help
@@ -4086,7 +4086,7 @@ msgstr "come sviluppare moduli per le proprie esigenze,"
 #: model_terms:forum.forum,faq:website_forum.forum_help
 #: model_terms:ir.ui.view,arch_db:website_forum.default_faq
 msgid "how to install Odoo on a specific infrastructure,"
-msgstr "come installare Odoo in una particolare infrastruttura,"
+msgstr "come installare Erpiant in una particolare infrastruttura,"
 
 #. module: website_forum
 #. odoo-javascript
@@ -4193,7 +4193,7 @@ msgstr "post"
 #: model_terms:forum.forum,faq:website_forum.forum_help
 #: model_terms:ir.ui.view,arch_db:website_forum.default_faq
 msgid "specific questions about Odoo service offers, etc."
-msgstr "domande su proposte di servizi Odoo particolari ecc."
+msgstr "domande su proposte di servizi Erpiant particolari ecc."
 
 #. module: website_forum
 #: model_terms:ir.ui.view,arch_db:website_forum.no_results_message
@@ -4245,7 +4245,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_forum.default_faq
 msgid "what's the best way to use Odoo for a specific business need,"
 msgstr ""
-"qual è il modo migliore di usare Odoo per una particolare attività "
+"qual è il modo migliore di usare Erpiant per una particolare attività "
 "lavorativa,"
 
 #. module: website_forum

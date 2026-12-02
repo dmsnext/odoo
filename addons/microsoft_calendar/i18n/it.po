@@ -145,7 +145,7 @@ msgstr "Data creazione"
 #. module: microsoft_calendar
 #: model:ir.model.fields.selection,name:microsoft_calendar.selection__microsoft_calendar_account_reset__delete_policy__delete_odoo
 msgid "Delete from Odoo"
-msgstr "Elimina da Odoo"
+msgstr "Elimina da Erpiant"
 
 #. module: microsoft_calendar
 #: model:ir.model.fields.selection,name:microsoft_calendar.selection__microsoft_calendar_account_reset__delete_policy__delete_both
@@ -224,7 +224,7 @@ msgid ""
 "Either update the events/attendees or archive these events %(details)s:\n"
 "%(invalid_events)s"
 msgstr ""
-"Per una corretta sincronizzazione tra Odoo e il calendario Outlook, tutti i "
+"Per una corretta sincronizzazione tra Erpiant e il calendario Outlook, tutti i "
 "partecipanti devono avere un indirizzo e-mail. Tuttavia, alcuni eventi non "
 "rispettano questa condizione. I calendari non verranno sincronizzati finché "
 "gli eventi non saranno corretti.\n"
@@ -239,7 +239,7 @@ msgid ""
 "organizer have its Odoo Calendar synced with Outlook Calendar."
 msgstr ""
 "Per avere un'organizzatore diverso nel tuo evento, è necessario che "
-"l'organizzatore abbia sincronizzato il calendario Odoo con il calendario "
+"l'organizzatore abbia sincronizzato il calendario Erpiant con il calendario "
 "Outlook."
 
 #. module: microsoft_calendar

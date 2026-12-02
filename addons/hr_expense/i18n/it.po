@@ -633,7 +633,7 @@ msgid ""
 "Artificial Intelligence will fill the data automatically."
 msgstr ""
 "Non tenere più gli scontrini in tasca, scatta solamente una foto della "
-"ricevuta e lascia che Odoo la digitalizzi per te. OCR e intelligenza "
+"ricevuta e lascia che Erpiant la digitalizzi per te. OCR e intelligenza "
 "artificiale compileranno i dati in modo automatico."
 
 #. module: hr_expense
@@ -1486,7 +1486,7 @@ msgstr "Cifre calcolate in base alle spese personali."
 #. module: hr_expense
 #: model_terms:ir.ui.view,arch_db:hr_expense.hr_expense_template_register_no_user
 msgid "Odoo"
-msgstr "Odoo"
+msgstr "Erpiant"
 
 #. module: hr_expense
 #: model_terms:ir.actions.act_window,help:hr_expense.action_hr_expense_account
@@ -1699,7 +1699,7 @@ msgid ""
 "navigate."
 msgstr ""
 "Pronto? Puoi salvare le modifiche manualmente o rifiutarle da qui. Non c'è "
-"<em>bisogno di salvare</em>-Odoo salverà ogni cosa per te mentre navighi."
+"<em>bisogno di salvare</em>-Erpiant salverà ogni cosa per te mentre navighi."
 
 #. module: hr_expense
 #: model:ir.model.fields,field_description:hr_expense.field_hr_expense_refuse_wizard__reason
@@ -1818,7 +1818,7 @@ msgstr "Acquisisci"
 #. odoo-javascript
 #: code:addons/hr_expense/static/src/components/qrcode_action.xml:0
 msgid "Scan this QR code to get the Odoo app:"
-msgstr "Per avere l'applicazione Odoo leggi questo codice QR:"
+msgstr "Per avere l'applicazione Erpiant leggi questo codice QR:"
 
 #. module: hr_expense
 #: model:ir.model.fields,help:hr_expense.field_hr_employee__expense_manager_id

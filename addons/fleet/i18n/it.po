@@ -1459,7 +1459,7 @@ msgid ""
 "            you when some contracts have to be renewed."
 msgstr ""
 "Gestisci tutti i contratti (leasing, assicurazioni ecc...) con\n"
-"            i relativi servizi e costi. Odoo avvisa automaticamente\n"
+"            i relativi servizi e costi. Erpiant avvisa automaticamente\n"
 "            quando devono essere rinnovati alcuni contratti."
 
 #. module: fleet
@@ -1467,7 +1467,7 @@ msgstr ""
 msgid "Manage efficiently your different effective vehicles Costs with Odoo."
 msgstr ""
 "Gestisci in modo efficiente i tuoi diversi costi effettivi dei veicoli con "
-"Odoo."
+"Erpiant."
 
 #. module: fleet
 #: model:fleet.service.type,name:fleet.type_service_service_10
