@@ -94,7 +94,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:l10n_it_edi.res_config_settings_view_form
 msgid "<span class=\"o_form_label\">Allow Odoo to process invoices</span>"
 msgstr ""
-"<span class=\"o_form_label\">Consenti a Odoo di inviare le fatture</span>"
+"<span class=\"o_form_label\">Consenti a Erpiant di inviare le fatture</span>"
 
 #. module: l10n_it_edi
 #: model_terms:ir.ui.view,arch_db:l10n_it_edi.res_config_settings_view_form
@@ -165,7 +165,7 @@ msgstr "Invio all'SdI in corso"
 #. module: l10n_it_edi
 #: model_terms:ir.ui.view,arch_db:l10n_it_edi.res_config_settings_view_form
 msgid "By checking this box, I accept that Odoo may process my invoices."
-msgstr "Selezionando questa casella, accetto che Odoo invii le mie fatture."
+msgstr "Selezionando questa casella, accetto che Erpiant invii le mie fatture."
 
 #. module: l10n_it_edi
 #: model:ir.model.fields,field_description:l10n_it_edi.field_account_bank_statement_line__l10n_it_cig
@@ -447,8 +447,8 @@ msgid ""
 "                                Once registered for testing or official, the "
 "mode cannot be changed."
 msgstr ""
-"In modalità demo, Odoo simula l'invio delle fatture all'Agenzia delle "
-"Entrate. In modalità test (sperimentale) Odoo invia le fatture a un servizio "
+"In modalità demo, Erpiant simula l'invio delle fatture all'Agenzia delle "
+"Entrate. In modalità test (sperimentale) Erpiant invia le fatture a un servizio "
 "non ufficiale. Una volta salvata l'impostazione, tutte le aziende nel "
 "database utilizzano questa configurazione. Una volta registrata, la modalità "
 "non può essere modificata."
@@ -717,7 +717,7 @@ msgid ""
 "Please delete the PDF attachment before sending to the SDI. Odoo will "
 "regenerate the PDF, making sure everything is consistent with the XML."
 msgstr ""
-"Ti chiediamo di eliminare l’allegato PDF prima di inviarlo all’SDI. Odoo "
+"Ti chiediamo di eliminare l’allegato PDF prima di inviarlo all’SDI. Erpiant "
 "rigenererà il PDF assicurandosi che tutto sia coerente con l’XML."
 
 #. module: l10n_it_edi
