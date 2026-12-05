@@ -627,6 +627,17 @@ class IrActionsReport(models.Model):
         with open(pdf_report_path, 'rb') as pdf_document:
             pdf_content = pdf_document.read()
 
+        # Erpiant come Creator/Producer anche sui PDF che non passano da un
+        # merge (ordini, DDT): wkhtmltopdf scrive «wkhtmltopdf» e «Qt».
+        try:
+            writer = PdfFileWriter()
+            writer.cloneReaderDocumentRoot(PdfFileReader(io.BytesIO(pdf_content), strict=False))
+            with io.BytesIO() as branded:
+                writer.write(branded)
+                pdf_content = branded.getvalue()
+        except Exception:
+            _logger.warning("Creator/Producer Erpiant non impostati sul PDF", exc_info=True)
+
         # Manual cleanup of the temporary files
         for temporary_file in temporary_files:
             try:
