@@ -4,7 +4,7 @@ from collections import defaultdict
 
 from odoo import Command, _, api, fields, models
 from odoo.exceptions import ValidationError
-from odoo.tools import float_repr
+from odoo.tools import format_amount, formatLang
 
 
 class SaleOrderDiscount(models.TransientModel):
@@ -130,6 +130,10 @@ class SaleOrderDiscount(models.TransientModel):
         if not total_price_per_tax_groups:
             # No valid lines on which the discount can be applied
             return
+        # Erpiant: percentuale con la virgola della lingua («Sconto 3,00%», non 3.00%)
+        # e, per l'importo fisso, l'importo nel nome della riga invece di una
+        # percentuale ricavata («Sconto 70,88 €», non «Sconto 1.59%»).
+        percent = formatLang(self.env, discount_percentage * 100, digits=discount_dp)
         if len(total_price_per_tax_groups) == 1:
             # No taxes, or all lines have the exact same taxes
             taxes = next(iter(total_price_per_tax_groups.keys()))
@@ -141,7 +145,9 @@ class SaleOrderDiscount(models.TransientModel):
                     taxes=taxes,
                     description=_(
                         "Discount %(percent)s%%",
-                        percent=float_repr(discount_percentage * 100, discount_dp),
+                        percent=percent,
+                    ) if self.discount_type != 'amount' else "%s %s" % (
+                        _("Discount"), format_amount(self.env, self.discount_amount, self.currency_id),
                     ),
                 ),
             }]
@@ -155,7 +161,7 @@ class SaleOrderDiscount(models.TransientModel):
                     description=_(
                         "Discount %(percent)s%%"
                         "- On products with the following taxes %(taxes)s",
-                        percent=float_repr(discount_percentage * 100, discount_dp),
+                        percent=percent,
                         taxes=", ".join(taxes.mapped('name')),
                     ) if self.discount_type != 'amount' else _(
                         "Discount"
@@ -164,7 +170,32 @@ class SaleOrderDiscount(models.TransientModel):
                     )
                 )
                 vals_list.append(discount_line_value)
-        return self.env['sale.order.line'].create(vals_list)
+        if self.discount_type == 'amount':
+            # Erpiant: prezzo al centesimo, non a sei decimali (-58,098298)
+            for vals in vals_list:
+                vals['price_unit'] = self.currency_id.round(vals['price_unit'])
+        order_total = self.sale_order_id.amount_total
+        lines = self.env['sale.order.line'].create(vals_list)
+        if self.discount_type == 'amount':
+            self._fit_discount_to_amount(lines[-1:], order_total - self.discount_amount)
+        return lines
+
+    def _fit_discount_to_amount(self, line, expected_total):
+        """Erpiant: il totale dell'ordine deve scendere esattamente dell'importo
+        scritto. Con il prezzo arrotondato al centesimo l'IVA può spostarlo di un
+        centesimo (70,89 € di sconto su 4.470,89 € dava 4.399,99 €): si prova il
+        prezzo dell'ultima riga di sconto a ±1 e ±2 centesimi e si tiene quello giusto.
+        """
+        order = self.sale_order_id
+        currency = self.currency_id
+        if not line or currency.is_zero(order.amount_total - expected_total):
+            return
+        base = line.price_unit
+        for cents in (1, -1, 2, -2):
+            line.price_unit = currency.round(base + cents * currency.rounding)
+            if currency.is_zero(order.amount_total - expected_total):
+                return
+        line.price_unit = base
 
     def action_apply_discount(self):
         self.ensure_one()
