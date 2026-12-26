@@ -60,8 +60,8 @@ msgid ""
 "Example: %(amount)s * %(discount_charge)s + %(price_surcharge)s → %"
 "(total_amount)s"
 msgstr ""
-"%(base)s con uno sconto di %(discount)s %% %(discount_type)s e una tassa "
-"aggiuntiva di %(surcharge)s\n"
+"%(base)s con %(discount)s %% %(discount_type)s e un supplemento di "
+"%(surcharge)s\n"
 "Esempio: %(amount)s * %(discount_charge)s + %(price_surcharge)s → %"
 "(total_amount)s"
 
@@ -4441,7 +4441,7 @@ msgstr "es. Rivenditori EUR"
 #. odoo-python
 #: code:addons/product/models/product_pricelist_item.py:0
 msgid "markup"
-msgstr "mark up"
+msgstr "di ricarico"
 
 #. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_document_form

@@ -197,7 +197,7 @@ class PricelistItem(models.Model):
                 item.price = formatLang(
                     item.env, item.fixed_price, dp="Product Price", currency_obj=item.currency_id)
             elif item.compute_price == 'percentage':
-                percentage = self._get_integer(item.percent_price)
+                percentage = self._format_percentage(item.percent_price)
                 if item.base_pricelist_id:
                     item.price = _(
                         "%(percentage)s %% discount on %(pricelist)s",
@@ -266,6 +266,8 @@ class PricelistItem(models.Model):
                 discounted_price = tools.float_round(discounted_price, precision_rounding=item.price_round)
             surcharge = tools.format_amount(item.env, item.price_surcharge, item.currency_id)
             discount_type, discount = self._get_displayed_discount(item)
+            # Il fattore usa il separatore della lingua («0,9», non «0.9») con i soli decimali utili.
+            factor_digits = len(('%.4f' % discount_factor).rstrip('0').split('.')[1])
 
             item.rule_tip = _(
                 "%(base)s with a %(discount)s %% %(discount_type)s and %(surcharge)s extra fee\n"
@@ -275,7 +277,7 @@ class PricelistItem(models.Model):
                 discount_type=discount_type,
                 surcharge=surcharge,
                 amount=tools.format_amount(item.env, 100, item.currency_id),
-                discount_charge=discount_factor,
+                discount_charge=formatLang(item.env, discount_factor, digits=factor_digits),
                 price_surcharge=surcharge,
                 total_amount=tools.format_amount(
                     item.env, discounted_price + item.price_surcharge, item.currency_id),
@@ -286,8 +288,13 @@ class PricelistItem(models.Model):
 
     def _get_displayed_discount(self, item):
         if item.base == 'standard_price':
-            return _("markup"), self._get_integer(item.price_markup)
-        return _("discount"), self._get_integer(item.price_discount)
+            return _("markup"), self._format_percentage(item.price_markup)
+        return _("discount"), self._format_percentage(item.price_discount)
+
+    def _format_percentage(self, percentage):
+        # «12,5», non «12.5»: separatore della lingua, senza decimali se è intera.
+        digits = len(('%.2f' % percentage).rstrip('0').split('.')[1])
+        return formatLang(self.env, percentage, digits=digits)
 
     #=== CONSTRAINT METHODS ===#
 
